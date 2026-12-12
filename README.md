@@ -1,5 +1,9 @@
 # Krypta
 
+<p align="center">
+  <img src="./img/final/img1.png" alt="Kripta welcome" width="820" />
+</p>
+
 **Krypta** è un password manager e vault desktop ad alte prestazioni, sviluppato con un'architettura moderna basata su **Electron**, **Express.js** e **SQLite**. Progettato con un forte focus sulla sicurezza informatica e sulla privacy assoluta, implementa un modello **Zero-Knowledge**: i dati sono crittografati localmente e né l'applicazione né il sistema sottostante possono decifrarli senza la chiave primaria dell'utente.
 
 Caratterizzato da un'interfaccia grafica rifinita in stile **Liquid Glass** e animazioni fluide gestite interamente via GPU, Krypta unisce usabilità e robustezza crittografica di livello industriale, predisposta per gli standard Post-Quantum.
@@ -60,21 +64,30 @@ Krypta opera completamente offline e non invia alcuna credenziale o dato sensibi
 
 ## Anteprime dell'Interfaccia
 
-<table>
-  <tr>
-    <td align="center"><img src="img/final/img1.png" alt="Krypta Anteprima 1" width="100%"/></td>
-    <td align="center"><img src="img/final/img2.png" alt="Krypta Anteprima 2" width="100%"/></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="img/final/img3.png" alt="Krypta Anteprima 3" width="100%"/></td>
-    <td align="center"><img src="img/final/img4.png" alt="Krypta Anteprima 4" width="100%"/></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="img/final/img5.png" alt="Krypta Anteprima 5" width="100%"/></td>
-    <td align="center"><img src="img/final/img6.png" alt="Krypta Anteprima 6" width="100%"/></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="img/final/img7.png" alt="Krypta Anteprima 7" width="100%"/></td>
-    <td align="center"><img src="img/final/img8.png" alt="Krypta Anteprima 8" width="100%"/></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./img/final/img2.png" alt="Kripta" width="820" />
+</p>
+
+<p align="center">
+  <img src="./img/final/img5.png" alt="Kripta" width="820" />
+</p>
+
+<p align="center">
+  <img src="./img/final/img8.png" alt="Kripta" width="820" />
+</p>
+
+<p align="center">
+  <img src="./img/final/img3.png" alt="Kripta" width="820" />
+</p>
+
+<p align="center">
+  <img src="./img/final/img7.png" alt="Kripta" width="820" />
+</p>
+
+<p align="center">
+  <img src="./img/final/img6.png" alt="Kripta" width="820" />
+</p>
+
+<p align="center">
+  <img src="./img/final/img4.png" alt="Kripta" width="820" />
+</p>
